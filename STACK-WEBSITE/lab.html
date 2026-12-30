@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lab | STACK</title>
+
+    <!-- Main website stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Lab page stylesheet -->
+    <link rel="stylesheet" href="css/lab.css">
+</head>
+
+<body>
+
+    <!-- HAMBURGER BUTTON -->
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- SIDEBAR OVERLAY -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-logo">STACK<span>.</span></div>
+
+        <nav class="sidebar-nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="learn.html">Learn</a>
+            <a href="simulator.html">Simulator</a>
+            <a href="lab.html">Lab</a>
+            <a href="games.html">Playground</a>
+        </nav>
+
+        <a href="simulator.html" class="sidebar-button">
+            Start Learning
+        </a>
+
+    </aside>
+
+    <!-- SIDEBAR BACKGROUND OVERLAY -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+
+    <!-- MAIN LAB CONTENT -->
+    <main class="lab-container">
+
+        <!-- PAGE INTRODUCTION -->
+        <header class="lab-header">
+    <h1 class="lab-label">STACK PROGRAMMING</h1>
+
+    <p>
+        Understand stack operations using simple C programs.
+    </p>
+</header>
+
+
+        <!-- PUSH SECTION -->
+        <section class="lab-section">
+
+            <div class="section-number">01</div>
+
+            <h2>PUSH Operation</h2>
+
+            <p class="section-description">
+                PUSH is used to insert a new element at the top of a stack.
+            </p>
+
+            <h3>Algorithm</h3>
+
+            <ol class="algorithm-list">
+                <li>Check whether the stack is full.</li>
+                <li>If full, display Stack Overflow.</li>
+                <li>Otherwise, increase TOP by one.</li>
+                <li>Insert the new element at TOP.</li>
+            </ol>
+
+            <h3>C Program</h3>
+
+            <div class="code-container">
+
+                <div class="code-header">
+                    <span>C SOURCE CODE</span>
+                    <button class="copy-btn" type="button">Copy Code</button>
+                </div>
+
+                <pre><code class="c-code">#include &lt;stdio.h&gt; // Includes standard input and output functions
+
+int main() { // Main function: program execution starts here
+
+    int stack[5] = {10, 20, 30}; // Creates a stack with capacity 5
+    int top = 2; // TOP points to the last element, which is 30
+    int value; // Variable to store the new element
+
+    printf("Enter a value: "); // Asks the user to enter a value
+    scanf("%d", &amp;value); // Reads the value entered by the user
+
+    if (top == 4) { // Checks whether the stack is full
+        printf("Stack Overflow"); // Displays overflow message
+    } else { // Runs when the stack is not full
+
+        top++; // Increases TOP by one position
+        stack[top] = value; // Inserts the new value at TOP
+
+        printf("Element pushed: %d\n", stack[top]); // Displays inserted element
+    } // Ends the if-else condition
+
+    return 0; // Ends the program successfully
+
+} // Ends the main function</code></pre>
+
+            </div>
+
+            <h3>Sample Input</h3>
+
+            <pre class="output-box">Enter a value: 40</pre>
+
+            <h3>Expected Output</h3>
+
+            <pre class="output-box">Element pushed: 40</pre>
+
+            <div class="concept-note">
+                <strong>Remember:</strong>
+                PUSH adds a new element at the TOP of the stack.
+            </div>
+
+        </section>
+
+
+        <!-- POP SECTION -->
+        <section class="lab-section">
+
+            <div class="section-number">02</div>
+
+            <h2>POP Operation</h2>
+
+            <p class="section-description">
+                POP is used to remove the top element from the stack.
+            </p>
+
+            <h3>Algorithm</h3>
+
+            <ol class="algorithm-list">
+                <li>Check whether the stack is empty.</li>
+                <li>If empty, display Stack Underflow.</li>
+                <li>Otherwise, display the top element.</li>
+                <li>Decrease TOP by one.</li>
+            </ol>
+
+            <h3>C Program</h3>
+
+            <div class="code-container">
+
+                <div class="code-header">
+                    <span>C SOURCE CODE</span>
+                    <button class="copy-btn" type="button">Copy Code</button>
+                </div>
+
+                <pre><code class="c-code">#include &lt;stdio.h&gt; // Includes standard input and output functions
+
+int main() { // Main function: program execution starts here
+
+    int stack[5] = {10, 20, 30}; // Creates a stack with three elements
+    int top = 2; // TOP points to the last element, which is 30
+
+    if (top == -1) { // Checks whether the stack is empty
+
+        printf("Stack Underflow"); // Displays underflow message
+
+    } else { // Runs when the stack contains elements
+
+        printf("Removed element: %d\n", stack[top]); // Displays top element
+        top--; // Decreases TOP by one position
+
+    } // Ends the if-else condition
+
+    return 0; // Ends the program successfully
+
+} // Ends the main function</code></pre>
+
+            </div>
+
+            <h3>Sample Stack</h3>
+
+            <pre class="output-box">10
+20
+30  &lt;-- TOP</pre>
+
+            <h3>Expected Output</h3>
+
+            <pre class="output-box">Removed element: 30</pre>
+
+            <div class="concept-note">
+                <strong>Remember:</strong>
+                POP removes the top element. The element below it becomes
+                the new TOP.
+            </div>
+
+        </section>
+
+
+        <!-- PEEK SECTION -->
+        <section class="lab-section">
+
+            <div class="section-number">03</div>
+
+            <h2>PEEK Operation</h2>
+
+            <p class="section-description">
+                PEEK displays the top element without removing it.
+            </p>
+
+            <h3>Algorithm</h3>
+
+            <ol class="algorithm-list">
+                <li>Check whether the stack is empty.</li>
+                <li>If empty, display Stack is Empty.</li>
+                <li>Otherwise, access the element at TOP.</li>
+                <li>Display the top element.</li>
+            </ol>
+
+            <h3>C Program</h3>
+
+            <div class="code-container">
+
+                <div class="code-header">
+                    <span>C SOURCE CODE</span>
+                    <button class="copy-btn" type="button">Copy Code</button>
+                </div>
+
+                <pre><code class="c-code">#include &lt;stdio.h&gt; // Includes standard input and output functions
+
+int main() { // Main function: program execution starts here
+
+    int stack[5] = {10, 20, 30}; // Creates a stack with three elements
+    int top = 2; // TOP points to the last element, which is 30
+
+    if (top == -1) { // Checks whether the stack is empty
+
+        printf("Stack is Empty"); // Displays empty stack message
+
+    } else { // Runs when the stack contains elements
+
+        printf("Top element: %d\n", stack[top]); // Displays the top element
+
+    } // Ends the if-else condition
+
+    return 0; // Ends the program successfully
+
+} // Ends the main function</code></pre>
+
+            </div>
+
+            <h3>Sample Stack</h3>
+
+            <pre class="output-box">10
+20
+30  &lt;-- TOP</pre>
+
+            <h3>Expected Output</h3>
+
+            <pre class="output-box">Top element: 30</pre>
+
+            <div class="concept-note">
+                <strong>Remember:</strong>
+                PEEK only displays the top element. It does not remove it.
+            </div>
+
+        </section>
+
+
+        <!-- END OF LAB -->
+        <footer class="lab-footer">
+            <h2>Keep Learning!</h2>
+
+            <p>
+                PUSH inserts, POP removes and PEEK views the top element.
+                All three operations follow the LIFO principle.
+            </p>
+        </footer>
+
+    </main>
+
+
+    <!-- COMMON WEBSITE JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+    <!-- LAB PAGE JAVASCRIPT -->
+    <script src="js/lab.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,565 @@
+
+/* ==================================
+   STACK LAB PAGE
+================================== */
+
+/* Main page container */
+.lab-container {
+    max-width: 1100px;
+    margin: 70px auto 40px;
+    padding: 25px;
+    color: #FFFFFF;
+}
+
+/* Page heading area */
+.lab-header {
+    margin-bottom: 45px;
+}
+
+/* Small heading label */
+.lab-label {
+    color: #C3073F;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+/* Main title */
+.lab-header h1 {
+    font-size: 38px;
+    margin: 15px 0;
+    color: #FFFFFF;
+}
+
+/* Introduction paragraph */
+.lab-header p {
+    color: #D0D0D0;
+    line-height: 1.8;
+    max-width: 750px;
+}
+
+
+/* ==================================
+   INDIVIDUAL LAB SECTIONS
+================================== */
+
+/* Each operation section */
+.lab-section {
+    position: relative;
+    background: #252528;
+    border: 1px solid #4E4E50;
+    border-radius: 14px;
+    padding: 30px;
+    margin-bottom: 35px;
+    transition: border-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+/* Hover effect */
+.lab-section:hover {
+    border-color: #950740;
+    transform: translateY(-3px);
+}
+
+/* Section number */
+.section-number {
+    color: #C3073F;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+/* Operation heading */
+.lab-section h2 {
+    color: #C3073F;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+/* Description */
+.section-description {
+    color: #D0D0D0;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Subheadings */
+.lab-section h3 {
+    color: #FFFFFF;
+    font-size: 17px;
+    margin: 25px 0 12px;
+}
+
+
+/* ==================================
+   ALGORITHM LIST
+================================== */
+
+/* Algorithm instructions */
+.algorithm-list {
+    padding-left: 25px;
+    color: #D0D0D0;
+    line-height: 2;
+}
+
+
+/* ==================================
+   CODE CONTAINER
+================================== */
+
+/* Code outer box */
+.code-container {
+    background: #1A1A1D;
+    border: 1px solid #6F2232;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Code heading bar */
+.code-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 18px;
+    background: #4E4E50;
+    color: #FFFFFF;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* Copy code button */
+.copy-btn {
+    background: #950740;
+    color: #FFFFFF;
+    border: none;
+    padding: 8px 13px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+/* Copy button hover */
+.copy-btn:hover {
+    background: #C3073F;
+}
+
+/* Code area */
+.code-container pre {
+    margin: 0;
+    padding: 22px;
+    overflow-x: auto;
+    white-space: pre;
+}
+
+/* C program text */
+.c-code {
+    color: #D0D0D0;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* ==================================
+   SAMPLE OUTPUT
+================================== */
+
+/* Output display */
+.output-box {
+    background: #1A1A1D;
+    border-left: 3px solid #C3073F;
+    border-radius: 5px;
+    color: #FFFFFF;
+    padding: 17px;
+    overflow-x: auto;
+    font-family: Consolas, monospace;
+    line-height: 1.7;
+}
+
+
+/* ==================================
+   CONCEPT NOTE
+================================== */
+
+/* Important learning message */
+.concept-note {
+    background: #1A1A1D;
+    border-left: 3px solid #950740;
+    border-radius: 5px;
+    padding: 17px;
+    margin-top: 25px;
+    color: #D0D0D0;
+    line-height: 1.7;
+}
+
+/* Highlight important word */
+.concept-note strong {
+    color: #C3073F;
+}
+
+
+/* ==================================
+   LAB FOOTER
+================================== */
+
+/* Bottom message */
+.lab-footer {
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 25px;
+}
+
+/* Footer heading */
+.lab-footer h2 {
+    color: #C3073F;
+}
+
+/* Footer paragraph */
+.lab-footer p {
+    color: #D0D0D0;
+    line-height: 1.8;
+}
+
+
+/* ==================================
+   HAMBURGER TO CROSS TRANSITION
+================================== */
+
+/* Hamburger button */
+.menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+/* Three hamburger lines */
+.menu-toggle span {
+    display: block;
+    width: 27px;
+    height: 3px;
+    background: #C3073F;
+    border-radius: 5px;
+    transition: transform 0.4s ease,
+                opacity 0.3s ease;
+}
+
+/* First line rotates */
+.menu-toggle.active span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+
+/* Middle line disappears */
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+/* Third line rotates */
+.menu-toggle.active span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+
+/* ==================================
+   MOBILE RESPONSIVE DESIGN
+================================== */
+
+@media (max-width: 768px) {
+
+    /* Smaller page spacing */
+    .lab-container {
+        margin-top: 65px;
+        padding: 15px;
+    }
+
+    /* Smaller main heading */
+    .lab-header h1 {
+        font-size: 29px;
+    }
+
+    /* Smaller section spacing */
+    .lab-section {
+        padding: 18px;
+    }
+
+    /* Smaller operation heading */
+    .lab-section h2 {
+        font-size: 23px;
+    }
+
+    /* Smaller code text */
+    .c-code {
+        font-size: 12px;
+    }
+
+    /* Smaller code padding */
+    .code-container pre {
+        padding: 14px;
+    }
+}
+
+/* ==================================
+   VS CODE STYLE C SYNTAX HIGHLIGHTING
+================================== */
+
+/* Code editor background */
+.code-container pre {
+    background: #1A1A1D;
+    padding: 22px;
+    overflow-x: auto;
+}
+
+/* Default code colour */
+.c-code {
+    color: #D4D4D4;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 14px;
+    line-height: 1.9;
+    white-space: pre;
+}
+
+/* C language keywords */
+.c-code .keyword {
+    color: #569CD6;
+    font-weight: bold;
+}
+
+/* Built-in functions */
+.c-code .function {
+    color: #DCDCAA;
+}
+
+/* Comments */
+.c-code .comment {
+    color: #6A9955;
+    font-style: italic;
+}
+
+/* Numbers */
+.c-code .number {
+    color: #B5CEA8;
+}
+
+/* Strings */
+.c-code .string {
+    color: #CE9178;
+}
+
+/* Preprocessor statements */
+.c-code .preprocessor {
+    color: #C586C0;
+}
+
+/* Operators */
+.c-code .operator {
+    color: #D4D4D4;
+}
+/* CENTER THE COMPLETE LAB PAGE */
+main.lab-container {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center !important;
+
+    width: min(1100px, calc(100% - 40px)) !important;
+    max-width: 1100px !important;
+
+    margin-left: auto !important;
+    margin-right: auto !important;
+
+    padding: 100px 0 50px;
+    box-sizing: border-box;
+}
+
+/* CENTER THE PAGE HEADING */
+.lab-header {
+    width: 100%;
+    text-align: center !important;
+    margin: 0 auto 40px !important;
+}
+
+/* KEEP EACH LAB SECTION CENTERED */
+.lab-section {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto 35px !important;
+    box-sizing: border-box;
+}
+
+/* CENTER THE FOOTER */
+.lab-footer {
+    width: 100%;
+    text-align: center !important;
+    margin: 0 auto;
+}
+
+/* Center only the Stack Programming heading and description */
+
+.lab-header {
+    text-align: center !important;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.lab-header h1 {
+    text-align: center !important;
+    font-size: 38px;
+}
+
+.lab-header p {
+    text-align: center !important;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Increase STACK PROGRAMMING text size */
+.lab-header .lab-label {
+    font-size: 32px !important;
+}
+
+.lab-header {
+    width: 100%;
+    text-align: center;
+    margin: 0 auto 45px;
+    padding-top: 0;
+}
+
+.lab-header .lab-label {
+    display: block;
+    color: #C3073F;
+    font-size: 48px !important;
+    font-weight: bold;
+    letter-spacing: 3px;
+    line-height: 1.2;
+    margin: 0 auto 20px;
+}
+
+.lab-header p {
+    color: #D0D0D0;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* =========================================
+   EXACT RED NEBULA GALAXY BACKGROUND
+========================================= */
+
+body {
+    background-color: #1A1A1D !important;
+
+    background-image:
+        linear-gradient(
+            rgba(26, 26, 29, 0.25),
+            rgba(26, 26, 29, 0.40)
+        ),
+        url("https://images.openai.com/static-rsc-4/sXfcTjwhIHyaLbgo2Xc94rxVtxPhN0IsRnGBCcNJSUvZL3yLtI_14drZEOmAHSGs2RPDpTqeGf8QMfUpBkWsWqBdfld4eO4p9bmHSSwrGmt7au6vSufAapHXtu_S5yLPIOgrVCB252RJJ6qEkbSbspsARm2HRN14BfLu6nPg_5E?purpose=inline");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Keep Lab content above the background */
+.lab-container {
+    position: relative;
+    z-index: 1;
+}
+
+/* DARK GALAXY BACKGROUND */
+body {
+    background-color: #1A1A1D !important;
+    background-image:
+        linear-gradient(
+            rgba(26, 26, 29, 0.25),
+            rgba(26, 26, 29, 0.40)
+        ),
+        url("https://images.openai.com/static-rsc-4/yiQsc7tf3EIO0yoJE4sR-eat3U2lBR9AjBHzeNtB1O_lVfWDdR8-J8xdSK0chQsM6t8Wqil-f43jeTrBvpsazMEtYWE3rUVDDMlII-QBs2ZytvMPTPGWTllhAACHyebNprepStt2q_iW-t-DPEAzRK4ge4colS_MOfk3YwbGVC4?purpose=inline");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* Keep Lab content visible above the background */
+.lab-container {
+    position: relative;
+    z-index: 1;
+}
+/* THREE-LAYER GALAXY BACKGROUND */
+body {
+    background-color: #1A1A1D !important;
+
+    background-image:
+        linear-gradient(
+            rgba(26, 26, 29, 0.30),
+            rgba(26, 26, 29, 0.45)
+        ),
+        url("https://images.openai.com/static-rsc-4/JQREpj9e5MPDgZoZrArsGMDnTcy3rJcwpNBn0hQFZuOdEvYtFa0l5l3s02AYWY02hC6gnWTC43CDA0N3E4enKaNdvIY5KKcG006WSPo1eoutPFqpQehUvJ6yAb5J6Pwvlue09ro6-R08B086uKpSYBwv2IwzKqarTVE4irHnOmI?purpose=inline"),
+        url("https://images.openai.com/static-rsc-4/sXfcTjwhIHyaLbgo2Xc94rxVtxPhN0IsRnGBCcNJSUvZL3yLtI_14drZEOmAHSGs2RPDpTqeGf8QMfUpBkWsWqBdfld4eO4p9bmHSSwrGmt7au6vSufAapHXtu_S5yLPIOgrVCB252RJJ6qEkbSbspsARm2HRN14BfLu6nPg_5E?purpose=inline"),
+        url("https://images.openai.com/static-rsc-4/yiQsc7tf3EIO0yoJE4sR-eat3U2lBR9AjBHzeNtB1O_lVfWDdR8-J8xdSK0chQsM6t8Wqil-f43jeTrBvpsazMEtYWE3rUVDDMlII-QBs2ZytvMPTPGWTllhAACHyebNprepStt2q_iW-t-DPEAzRK4ge4colS_MOfk3YwbGVC4?purpose=inline");
+
+    background-size: cover, cover, cover;
+    background-position: center, center, center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+.lab-container {
+    position: relative;
+    z-index: 1;
+}
+/* HAMBURGER WHITE COLOR FIX */
+
+.menu-toggle span {
+    background-color: #FFFFFF !important;
+}
+
+/* Keep existing hamburger border unchanged */
+.menu-toggle {
+    border-color: inherit !important;
+}
+
+/* Hamburger to cross transition */
+.menu-toggle.active span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+/* HAMBURGER: RED BORDER, WHITE LINES */
+
+.menu-toggle {
+    border: 2px solid #C3073F !important;
+}
+
+.menu-toggle span {
+    background-color: #FFFFFF !important;
+}
+
+/* Hamburger to cross animation */
+.menu-toggle.active span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}

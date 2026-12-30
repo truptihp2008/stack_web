@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Stack Simulator | STACK</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/simulator.css">
+    <link rel="stylesheet" href="css/robot.css">
+</head>
+
+<body>
+
+<!-- HAMBURGER BUTTON -->
+<button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- SIDEBAR OVERLAY -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-logo">STACK<span>.</span></div>
+
+        <nav class="sidebar-nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="learn.html">Learn</a>
+            <a href="simulator.html">Simulator</a>
+            <a href="lab.html">Lab</a>
+            <a href="games.html">Playground</a>
+        </nav>
+
+        <a href="simulator.html" class="sidebar-button">
+            Start Learning
+        </a>
+
+    </aside>
+
+<!-- SIDEBAR OVERLAY -->
+
+
+    <!-- Keep your existing Learn page hamburger/sidebar navigation here -->
+
+    <main class="simulator-page">
+
+        <!-- Heading -->
+        <section class="simulator-heading">
+
+            <h1>Interactive Stack Simulation</h1>
+
+            <p>
+                Watch our robot perform PUSH, PEEK and POP operations.
+                Understand the LIFO principle through animation.
+            </p>
+
+        </section>
+
+        <!-- Simulation card -->
+        <section class="simulator-card">
+
+            <!-- Current operation -->
+            <div class="simulation-topbar">
+                <h2 id="operationTitle">Robot Stack Simulation</h2>
+            </div>
+
+            <!-- Main stage -->
+            <div class="simulation-stage">
+
+                <!-- Robot -->
+                <div class="robot-section">
+
+                    <div class="robot" id="robot">
+
+                        <div class="robot-head">
+
+                            <div class="robot-eyes">
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="robot-mouth"></div>
+
+                        </div>
+
+                        <div class="robot-body">
+                            <div class="robot-core"></div>
+                        </div>
+
+                        <div class="robot-arm robot-arm-left">
+                            <div class="robot-hand"></div>
+                        </div>
+
+                        <div class="robot-arm robot-arm-right">
+                            <div class="robot-hand"></div>
+                        </div>
+
+                        <div class="robot-leg robot-leg-left"></div>
+                        <div class="robot-leg robot-leg-right"></div>
+
+                    </div>
+
+                    <div id="robotMessage" class="robot-message">
+                        Hello! Let's learn stack operations.
+                    </div>
+
+                </div>
+
+                <!-- Stack -->
+                <div class="stack-section">
+
+                    <div class="stack-platform">
+
+                        <div id="topIndicator" class="top-indicator">
+                            TOP
+                        </div>
+
+                        <div id="stackContainer" class="stack-container">
+                            <!-- Blocks are created by JavaScript -->
+                        </div>
+
+                    </div>
+
+                    <p id="stackStatus">
+                        Stack is empty
+                    </p>
+
+                </div>
+
+                <!-- Galaxy particles container -->
+                <div id="galaxyEffect" class="galaxy-effect"></div>
+
+            </div>
+
+            <!-- Current task explanation -->
+            <div class="task-explanation">
+
+                <span class="task-label">CURRENT OPERATION</span>
+
+                <p id="taskExplanation">
+                    Get ready! The robot will start the demonstration.
+                </p>
+
+            </div>
+
+            <!-- Replay -->
+            <div class="demo-controls">
+
+                <button id="replayButton">
+                    REPLAY SIMULATION
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- LIFO explanation -->
+        <section class="simulator-note">
+
+            <h2>LIFO Principle</h2>
+
+            <h3>Last In, First Out</h3>
+
+            <p>
+                The last element inserted into a stack is the
+                first element removed from it.
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+    <script src="js/robot.js"></script>
+    <script src="js/simulator.js"></script>
+
+</body>
+</html>

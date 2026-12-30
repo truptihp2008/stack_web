@@ -1,0 +1,755 @@
+
+/* ==========================================
+   STACK WEBSITE - SIMULATOR PAGE
+   Original STACK color palette
+========================================== */
+
+:root {
+    --bg: #1A1A1D;
+    --secondary: #4E4E50;
+    --burgundy: #6F2232;
+    --wine: #950740;
+    --crimson: #C3073F;
+    --white: #FFFFFF;
+    --text: #D0D0D0;
+}
+
+/* ==========================================
+   MAIN PAGE
+========================================== */
+
+.simulator-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 45px 6%;
+    background: var(--bg);
+    color: var(--white);
+}
+
+/* ==========================================
+   PAGE HEADING
+========================================== */
+
+.simulator-heading {
+    max-width: 900px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.section-tag {
+    color: var(--crimson);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.simulator-heading h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.simulator-heading p:last-child {
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* ==========================================
+   MAIN SIMULATOR CARD
+========================================== */
+
+.simulator-card {
+    max-width: 1100px;
+    margin: auto;
+    padding: 28px;
+    background: #242427;
+    border: 1px solid var(--burgundy);
+    border-radius: 18px;
+    box-shadow:
+        0 0 25px rgba(111, 34, 50, 0.18),
+        0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* ==========================================
+   TOP BAR
+========================================== */
+
+.simulation-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--secondary);
+}
+
+.simulation-topbar h2 {
+    font-size: 20px;
+}
+
+.simulation-live {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.live-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--crimson);
+    box-shadow: 0 0 10px var(--crimson);
+}
+
+/* ==========================================
+   SIMULATION STAGE
+========================================== */
+
+.simulation-stage {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 25px;
+    min-height: 390px;
+    margin-top: 20px;
+    padding: 25px;
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(111, 34, 50, 0.18),
+            transparent 70%
+        ),
+        #1A1A1D;
+    border: 1px solid var(--secondary);
+    border-radius: 14px;
+}
+
+/* ==========================================
+   ROBOT SECTION
+========================================== */
+
+.robot-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+.robot-message {
+    max-width: 260px;
+    min-height: 45px;
+    padding: 12px 18px;
+    margin-top: 5px;
+    background: var(--burgundy);
+    border: 1px solid var(--wine);
+    border-radius: 12px;
+    color: var(--white);
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.5;
+    box-shadow: 0 0 15px rgba(149, 7, 64, 0.2);
+}
+
+/* ==========================================
+   STACK SECTION
+========================================== */
+
+.stack-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.stack-section h3 {
+    margin-bottom: 20px;
+    color: var(--white);
+    letter-spacing: 3px;
+    font-size: 17px;
+}
+
+/* Stack platform */
+
+.stack-platform {
+    position: relative;
+    width: 245px;
+    height: 255px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 12px;
+    background: rgba(78, 78, 80, 0.12);
+    border-bottom: 5px solid var(--burgundy);
+    border-radius: 8px;
+}
+
+/* Stack container */
+
+.stack-container {
+    position: relative;
+    width: 190px;
+    min-height: 0;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 5px;
+    z-index: 2;
+}
+
+/* Individual stack blocks */
+
+.stack-block {
+    position: relative;
+    width: 190px;
+    height: 38px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--burgundy);
+    border: 2px solid var(--crimson);
+    border-radius: 5px;
+
+    color: var(--white);
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    box-shadow:
+        inset 0 0 10px rgba(195, 7, 63, 0.2),
+        0 4px 8px rgba(0, 0, 0, 0.25);
+
+    transition:
+        transform 0.4s ease,
+        opacity 0.4s ease,
+        background 0.3s ease;
+}
+
+/* Top element highlight */
+
+.stack-block.top-element {
+    background: var(--wine);
+    border-color: var(--white);
+    box-shadow:
+        0 0 12px rgba(195, 7, 63, 0.45);
+}
+
+/* Stack base */
+
+
+
+/* Stack status */
+
+#stackStatus {
+    margin-top: 18px;
+    color: var(--text);
+    font-size: 13px;
+    text-align: center;
+}
+
+/* ==========================================
+   OPERATION CONTROLS
+========================================== */
+
+.operation-controls {
+    margin-top: 30px;
+    padding-top: 24px;
+    border-top: 1px solid var(--secondary);
+}
+
+.operation-controls h3 {
+    margin-bottom: 18px;
+    font-size: 18px;
+}
+
+/* Push input */
+
+.push-input {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.push-input input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px 15px;
+    background: var(--bg);
+    border: 1px solid var(--secondary);
+    border-radius: 7px;
+    outline: none;
+    color: var(--white);
+    font-size: 14px;
+}
+
+.push-input input:focus {
+    border-color: var(--crimson);
+    box-shadow: 0 0 8px rgba(195, 7, 63, 0.2);
+}
+
+.push-input input::placeholder {
+    color: var(--text);
+}
+
+/* Buttons */
+
+.operation-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.operation-controls button,
+.demo-controls button {
+    min-height: 43px;
+    padding: 11px 18px;
+    background: var(--burgundy);
+    border: 1px solid var(--crimson);
+    border-radius: 7px;
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.operation-controls button:hover,
+.demo-controls button:hover {
+    background: var(--crimson);
+    box-shadow: 0 0 15px rgba(195, 7, 63, 0.3);
+    transform: translateY(-2px);
+}
+
+.operation-controls button:disabled,
+.demo-controls button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ==========================================
+   STACK INFORMATION
+========================================== */
+
+.stack-information {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-top: 25px;
+}
+
+.info-box {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 17px;
+    background: var(--bg);
+    border: 1px solid var(--secondary);
+    border-radius: 9px;
+    text-align: center;
+}
+
+.info-box span {
+    color: var(--text);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.info-box strong {
+    color: var(--white);
+    font-size: 22px;
+}
+
+/* ==========================================
+   SIMULATION STATUS
+========================================== */
+
+.simulation-status {
+    margin-top: 20px;
+    padding: 14px;
+    background: rgba(111, 34, 50, 0.2);
+    border-left: 4px solid var(--crimson);
+    border-radius: 5px;
+    color: var(--text);
+    font-size: 13px;
+    text-align: center;
+}
+
+/* ==========================================
+   AUTOMATIC DEMO
+========================================== */
+
+.demo-controls {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.demo-controls button {
+    min-width: 230px;
+}
+
+/* ==========================================
+   EDUCATIONAL NOTE
+========================================== */
+
+.simulator-note {
+    max-width: 1100px;
+    margin: 30px auto 0;
+    padding: 23px;
+    background: #242427;
+    border-left: 4px solid var(--crimson);
+    border-radius: 10px;
+}
+
+.simulator-note h2 {
+    margin-bottom: 10px;
+    font-size: 19px;
+}
+
+.simulator-note p {
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 768px) {
+
+    .simulator-page {
+        padding: 30px 4%;
+    }
+
+    .simulator-card {
+        padding: 18px;
+    }
+
+    .simulation-stage {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 20px 10px;
+    }
+
+    .stack-information {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .simulation-topbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .operation-buttons {
+        grid-template-columns: 1fr;
+    }
+
+    .push-input {
+        flex-direction: column;
+    }
+
+    .stack-platform {
+        width: 100%;
+        max-width: 245px;
+    }
+
+}
+
+/* =====================================
+   STACK BLOCK ANIMATIONS
+===================================== */
+
+.stack-block {
+    animation: blockAppear 0.55s ease both;
+    transform-origin: center bottom;
+}
+
+@keyframes blockAppear {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.85);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Highlight the top element */
+
+.stack-block.top-element {
+    border-color: #FFFFFF;
+    box-shadow:
+        0 0 8px #C3073F,
+        inset 0 0 8px #950740;
+}
+
+/* Button disabled state */
+
+.operation-controls button:disabled,
+.demo-controls button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* =====================================
+   ROBOT MOVEMENT
+===================================== */
+
+.simulation-stage {
+    position: relative;
+    overflow: hidden;
+    min-height: 390px;
+}
+
+.robot-section {
+    position: absolute;
+    left: 4%;
+    top: 52%;
+    width: 240px;
+    transform: translateY(-50%);
+    z-index: 5;
+    transition: left 1.1s ease-in-out;
+}
+
+.stack-section {
+    position: absolute;
+    right: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+
+/* Robot carrying a block */
+
+.carried-block {
+    position: absolute;
+    left: 160px;
+    top: 145px;
+    width: 55px;
+    height: 34px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #950740;
+    border: 2px solid #C3073F;
+    border-radius: 5px;
+
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 800;
+
+    box-shadow: 0 0 12px #C3073F;
+    z-index: 10;
+
+    animation: carriedBlock 0.5s ease-in-out infinite alternate;
+}
+
+@keyframes carriedBlock {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-5px);
+    }
+}
+
+/* Robot carrying pose */
+
+.robot.carrying .robot-arm-right {
+    transform: rotate(-75deg);
+}
+
+/* Robot scanning */
+
+.robot.scanning .robot-eyes span {
+    box-shadow: 0 0 12px #C3073F, 0 0 22px #C3073F;
+    transform: scale(1.25);
+}
+
+/* =====================================
+   GALAXY PARTICLE EFFECT
+===================================== */
+
+.galaxy-effect {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 20;
+}
+
+.galaxy-particle {
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+
+    box-shadow: 0 0 9px currentColor;
+
+    animation: galaxySpiral 1s ease-out forwards;
+}
+
+@keyframes galaxySpiral {
+    0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(1) rotate(0);
+    }
+
+    45% {
+        opacity: 1;
+        transform:
+            translate(
+                calc(var(--move-x) * 0.45),
+                calc(var(--move-y) * 0.45)
+            )
+            scale(1.5)
+            rotate(var(--spin));
+    }
+
+    100% {
+        opacity: 0;
+        transform:
+            translate(var(--move-x), var(--move-y))
+            scale(0)
+            rotate(var(--spin));
+    }
+}
+
+/* Current task explanation */
+
+.task-explanation {
+    margin-top: 22px;
+    padding: 17px 20px;
+    background: #1A1A1D;
+    border: 1px solid #6F2232;
+    border-left: 4px solid #C3073F;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.task-label {
+    display: block;
+    margin-bottom: 8px;
+    color: #C3073F;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.task-explanation p {
+    color: #FFFFFF;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Replay button */
+
+.demo-controls button {
+    background: #6F2232;
+    color: #FFFFFF;
+    border: 1px solid #C3073F;
+    padding: 13px 25px;
+    border-radius: 7px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.demo-controls button:hover {
+    background: #C3073F;
+}
+
+@media (max-width: 650px) {
+    .simulation-stage {
+        min-height: 620px;
+    }
+
+    .robot-section {
+        left: 2%;
+        top: 145px;
+        transform: translateY(-50%) scale(0.85);
+        transform-origin: left center;
+    }
+
+    .stack-section {
+        top: 420px;
+        right: 50%;
+        transform: translate(50%, -50%) scale(0.85);
+    }
+}
+
+/* TOP indicator */
+
+.top-indicator {
+    position: absolute;
+    top: -30px;
+    width: 100%;
+    text-align: center;
+    color: #C3073F;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* Replay disabled while running */
+
+#replayButton:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* =====================================
+   SIMULATOR - THREE LAYER GALAXY THEME
+===================================== */
+
+body:has(.simulator-page) {
+    background-color: #1A1A1D !important;
+
+    background-image:
+        linear-gradient(
+            rgba(26, 26, 29, 0.25),
+            rgba(26, 26, 29, 0.40)
+        ),
+        url("https://images.openai.com/static-rsc-4/JQREpj9e5MPDgZoZrArsGMDnTcy3rJcwpNBn0hQFZuOdEvYtFa0l5l3s02AYWY02hC6gnWTC43CDA0N3E4enKaNdvIY5KKcG006WSPo1eoutPFqpQehUvJ6yAb5J6Pwvlue09ro6-R08B086uKpSYBwv2IwzKqarTVE4irHnOmI?purpose=inline"),
+        url("https://images.openai.com/static-rsc-4/sXfcTjwhIHyaLbgo2Xc94rxVtxPhN0IsRnGBCcNJSUvZL3yLtI_14drZEOmAHSGs2RPDpTqeGf8QMfUpBkWsWqBdfld4eO4p9bmHSSwrGmt7au6vSufAapHXtu_S5yLPIOgrVCB252RJJ6qEkbSbspsARm2HRN14BfLu6nPg_5E?purpose=inline"),
+        url("https://images.openai.com/static-rsc-4/yiQsc7tf3EIO0yoJE4sR-eat3U2lBR9AjBHzeNtB1O_lVfWDdR8-J8xdSK0chQsM6t8Wqil-f43jeTrBvpsazMEtYWE3rUVDDMlII-QBs2ZytvMPTPGWTllhAACHyebNprepStt2q_iW-t-DPEAzRK4ge4colS_MOfk3YwbGVC4?purpose=inline");
+
+    background-size: cover, cover, cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* Keep simulator sections transparent */
+body:has(.simulator-page) .simulator-page {
+    background: transparent !important;
+}
+
+/* Preserve the galaxy wallpaper behind the simulation */
+body:has(.simulator-page) .simulator-card,
+body:has(.simulator-page) .simulation-stage,
+body:has(.simulator-page) .simulator-note {
+    background-color: rgba(26, 26, 29, 0.65) !important;
+}

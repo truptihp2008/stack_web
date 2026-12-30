@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Stack | STACK</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- HAMBURGER BUTTON -->
+<!-- HAMBURGER BUTTON -->
+<button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+<!-- SIDEBAR OVERLAY -->
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<!-- LEFT SIDEBAR -->
+<aside class="sidebar" id="sidebar">
+
+    <div class="sidebar-logo">STACK<span>.</span></div>
+
+    <nav class="sidebar-nav">
+
+        <a href="index.html">Home</a>
+
+        <a href="learn.html" class="active">Learn</a>
+
+        <a href="simulator.html">Simulator</a>
+
+        <a href="lab.html">Lab</a>
+
+        <a href="games.html">Playground</a>
+
+    </nav>
+
+    <a href="simulator.html" class="sidebar-button">
+        Start Learning
+    </a>
+
+</aside>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <div class="logo">STACK<span>.</span></div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="learn.html">Learn</a>
+            <a href="index.html#simulator">Simulator</a>
+            <a href="index.html#lab">Lab</a>
+            <a href="index.html#games">Playground</a>
+        </nav>
+
+        <a href="index.html#simulator" class="nav-button">
+            Start Learning
+        </a>
+
+    </header>
+
+
+    <!-- LEARN PAGE CONTENT -->
+    <main>
+
+        <section class="learn-section" id="learn">
+
+            <!-- PAGE HEADING -->
+            <div class="section-heading">
+
+                <span class="section-tag">STACK FUNDAMENTALS</span>
+
+                <h1>Learn About <span>Stack</span></h1>
+
+                <p>
+                    Understand the concepts, principles and operations
+                    of Stack Data Structures.
+                </p>
+
+            </div>
+
+
+            <!-- LEARNING CARDS -->
+            <div class="learn-content">
+
+
+                <!-- CARD 1: WHAT IS STACK -->
+                <div class="learn-card">
+
+                    <h3>What is a Stack?</h3>
+
+                    <p>
+                        A Stack is a linear data structure that follows
+                        the LIFO principle (Last In, First Out).
+                        Insertion and deletion take place at one end
+                        called TOP.
+                    </p>
+
+                </div>
+
+
+                <!-- CARD 2: LIFO -->
+                <div class="learn-card">
+
+                    <h3>What is LIFO?</h3>
+
+                    <p>
+                        LIFO means Last In, First Out.
+                        The element inserted last is removed first.
+                    </p>
+
+                    <div class="lifo-example">
+
+                        <div class="lifo-item">3 - Last In</div>
+                        <div class="lifo-item">2</div>
+                        <div class="lifo-item">1 - First In</div>
+
+                        <div class="lifo-arrow">
+                            ↑ Last element comes out first
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 3: BASIC STACK OPERATIONS -->
+                <div class="learn-card">
+
+                    <h3>Basic Stack Operations</h3>
+
+                    <div class="operation-item">
+
+                        <span class="operation-number">01</span>
+
+                        <div>
+                            <h4>PUSH</h4>
+                            <p>Adds a new element to the top.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="operation-item">
+
+                        <span class="operation-number">02</span>
+
+                        <div>
+                            <h4>POP</h4>
+                            <p>Removes the top element.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="operation-item">
+
+                        <span class="operation-number">03</span>
+
+                        <div>
+                            <h4>PEEK</h4>
+                            <p>Displays the top element without removing it.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 4: INTERACTIVE STACK SIMULATION -->
+                <div class="learn-card simulation-card">
+
+                    <h3>Interactive Stack Simulation</h3>
+
+                    <p>
+                        Watch how elements enter and leave a stack.
+                        Understand the LIFO principle through animation.
+                    </p>
+
+                    <div class="simulation-status" id="simulationStatus">
+                        Click Start Simulation to begin!
+                    </div>
+
+                    <div class="simulation-stack-area">
+
+                        <div class="simulation-top" id="simulationTop">
+                            TOP ↓
+                        </div>
+
+                        <div class="simulation-stack" id="simulationStack">
+                            <!-- Elements will appear here -->
+                        </div>
+
+                        <div class="simulation-base">
+                            STACK
+                        </div>
+
+                    </div>
+
+                    <div class="simulation-buttons">
+
+                        <button id="startSimulation" class="sim-button">
+                            Start Simulation
+                        </button>
+
+                        <button id="resetSimulation" class="sim-reset-button">
+                            Reset
+                        </button>
+
+                    </div>
+
+                    <div class="lifo-highlight" id="lifoHighlight">
+
+                        <h4>LIFO Principle</h4>
+
+                        <p>Last In, First Out</p>
+
+                        <div id="lifoExplanation">
+                            The last element inserted will be the first
+                            element removed.
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

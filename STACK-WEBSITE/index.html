@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STACK Website</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HAMBURGER BUTTON -->
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- SIDEBAR OVERLAY -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-logo">STACK<span>.</span></div>
+
+        <nav class="sidebar-nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="learn.html">Learn</a>
+            <a href="simulator.html">Simulator</a>
+            <a href="lab.html">Lab</a>
+            <a href="games.html">Playground</a>
+        </nav>
+
+        <a href="simulator.html" class="sidebar-button">
+            Start Learning
+        </a>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="page-content">
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="hero-tag">
+                    LEARN • INTERACT • PLAY
+                </span>
+
+                <h1>
+                    Understand the
+                    <span>STACK</span>
+                </h1>
+
+                <h2>Learn the Logic. Experience the Stack.</h2>
+
+                <p>
+                    Discover the power of Stack Data Structures through
+                    interactive demonstrations, animations and exciting games.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="learn.html" class="primary-button">
+                        Explore Stack
+                    </a>
+
+                    <a href="simulator.html" class="secondary-button">
+                        Try Simulator
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="stack-demo">
+
+                    <!-- PUSH BUBBLE -->
+                    <div class="operation-bubble push-bubble">
+                        <h3>PUSH</h3>
+                        <div class="bubble-arrow">➜</div>
+                        <small>Insert Element</small>
+                    </div>
+
+                    <!-- STACK DIAGRAM -->
+                    <div class="stack-container">
+
+                        <div class="top-label">TOP ↓</div>
+
+                        <div class="stack-block">50</div>
+                        <div class="stack-block">40</div>
+                        <div class="stack-block">30</div>
+                        <div class="stack-block">20</div>
+                        <div class="stack-block">10</div>
+
+                        <div class="stack-base">STACK</div>
+
+                    </div>
+
+                    <!-- POP BUBBLE -->
+                    <div class="operation-bubble pop-bubble">
+                        <h3>POP</h3>
+                        <div class="bubble-arrow">➜</div>
+                        <small>Remove Element</small>
+                    </div>
+
+                    <!-- LIFO PRINCIPLE -->
+                    <div class="lifo-principle">
+                        <h3>LAST IN, <span>FIRST OUT</span></h3>
+                        <p>
+                            LIFO: The last element inserted is the
+                            first element removed.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- SIDEBAR JAVASCRIPT -->
+    <script>
+        const menuToggle = document.getElementById("menuToggle");
+        const sidebar = document.getElementById("sidebar");
+        const overlay = document.getElementById("sidebarOverlay");
+
+        function openSidebar() {
+            sidebar.classList.add("sidebar-open");
+            overlay.classList.add("overlay-visible");
+            menuToggle.classList.add("menu-active");
+            menuToggle.setAttribute("aria-expanded", "true");
+            menuToggle.setAttribute("aria-label", "Close navigation menu");
+        }
+
+        function closeSidebar() {
+            sidebar.classList.remove("sidebar-open");
+            overlay.classList.remove("overlay-visible");
+            menuToggle.classList.remove("menu-active");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Open navigation menu");
+        }
+
+        menuToggle.addEventListener("click", function () {
+            if (sidebar.classList.contains("sidebar-open")) {
+                closeSidebar();
+            } else {
+                openSidebar();
+            }
+        });
+
+        overlay.addEventListener("click", closeSidebar);
+
+        document.querySelectorAll(".sidebar-nav a, .sidebar-button")
+            .forEach(function (link) {
+                link.addEventListener("click", closeSidebar);
+            });
+
+        document.addEventListener("keydown", function (event) {
+            if (event.key === "Escape") {
+                closeSidebar();
+            }
+        });
+    </script>
+
+</body>
+</html>

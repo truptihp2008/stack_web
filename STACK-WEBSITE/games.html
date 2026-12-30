@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Playground | STACK</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/games.css">
+</head>
+
+<body>
+
+    <!-- HAMBURGER BUTTON -->
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- SIDEBAR OVERLAY: Keep only ONE -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-logo">STACK<span>.</span></div>
+
+        <nav class="sidebar-nav">
+            <a href="index.html">Home</a>
+            <a href="learn.html">Learn</a>
+            <a href="simulator.html">Simulator</a>
+            <a href="lab.html">Lab</a>
+            <a href="games.html" class="active">Playground</a>
+        </nav>
+
+        <a href="simulator.html" class="sidebar-button">
+            Start Learning
+        </a>
+
+    </aside>
+
+    <main class="playground-container">
+
+        <header class="playground-header">
+            <span class="playground-label">
+                INTERACTIVE LEARNING ZONE
+            </span>
+
+            <h1>STACK PLAYGROUND</h1>
+
+            <p>
+                Test your logic, challenge your coding skills
+                and become a Stack Master!
+            </p>
+        </header>
+
+        <!-- SCORE DASHBOARD -->
+        <section class="score-dashboard">
+
+            <div class="score-box">
+                <span class="score-icon">🏆</span>
+                <div>
+                    <h3 id="totalScore">0</h3>
+                    <p>Total Points</p>
+                </div>
+            </div>
+
+            <div class="score-box">
+                <span class="score-icon">🎯</span>
+                <div>
+                    <h3 id="completedActivities">0</h3>
+                    <p>Activities Completed</p>
+                </div>
+            </div>
+
+            <div class="score-box">
+                <span class="score-icon">⭐</span>
+                <div>
+                    <h3 id="bestScore">0</h3>
+                    <p>Best Score</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- FOUR GAMES -->
+        <section class="activities-section" id="activitiesSection">
+
+            <div class="section-heading">
+                <h2>Choose Your Challenge</h2>
+                <p>Select an activity and start practicing!</p>
+            </div>
+
+            <div class="activity-grid">
+
+                <article class="activity-card">
+                    <div class="activity-icon">🧠</div>
+                    <span class="difficulty easy">EASY</span>
+                    <h3>Quick MCQ Challenge</h3>
+                    <p>
+                        Test your knowledge of stacks, LIFO,
+                        PUSH, POP, PEEK and more.
+                    </p>
+                    <button class="start-btn" data-activity="mcq">
+                        Start Challenge →
+                    </button>
+                </article>
+
+                <article class="activity-card">
+                    <div class="activity-icon">💻</div>
+                    <span class="difficulty medium">MEDIUM</span>
+                    <h3>Predict the Output</h3>
+                    <p>
+                        Read small C programs and predict
+                        what they will display.
+                    </p>
+                    <button class="start-btn" data-activity="output">
+                        Start Challenge →
+                    </button>
+                </article>
+
+                <article class="activity-card">
+                    <div class="activity-icon">⏱️</div>
+                    <span class="difficulty hard">HARD</span>
+                    <h3>Beat the Clock</h3>
+                    <p>
+                        Answer stack questions before
+                        the timer runs out.
+                    </p>
+                    <button class="start-btn" data-activity="clock">
+                        Start Challenge →
+                    </button>
+                </article>
+
+                <article class="activity-card">
+                    <div class="activity-icon">🔍</div>
+                    <span class="difficulty hard">HARD</span>
+                    <h3>Find the Error</h3>
+                    <p>
+                        Examine C programs and identify
+                        the line containing the mistake.
+                    </p>
+                    <button class="start-btn" data-activity="error">
+                        Start Challenge →
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- GAME WORKSPACE -->
+        <section class="activity-workspace"
+            id="activityWorkspace" hidden>
+
+            <div class="workspace-top">
+                <button id="backButton" class="back-btn">
+                    ← Back to Playground
+                </button>
+
+                <span id="activityProgress">
+                    Ready to begin
+                </span>
+            </div>
+
+            <div id="activityContent"></div>
+
+        </section>
+
+        <footer class="playground-footer">
+            <p>STACK © 2026 | Learn • Explore • Practice</p>
+        </footer>
+
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+    <script src="js/games.js"></script>
+
+</body>
+</html>
